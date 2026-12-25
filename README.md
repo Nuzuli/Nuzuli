@@ -13,7 +13,7 @@ Saya suka membangun *tools* yang memecahkan masalah nyata dan bereksperimen deng
 Berikut adalah beberapa repositori yang saya banggakan:
 
 * 🛡️ **[antimata](https://github.com/Nuzuli/antimata)** — Alat pertahanan privasi: cek stalkerware di Android, audit izin aplikasi, dan bersihkan metadata.
-* 🧹 **[kualitasid](https://github.com ku /Nuzuli/kualitasid)** — Profil dan pembersih kualitas data untuk format Indonesia (NIK, NPWP, HP, Rupiah).
+* 🧹 **[kualitasid](https://github.com/Nuzuli/kualitasid)** — Profil dan pembersih kualitas data untuk format Indonesia (NIK, NPWP, HP, Rupiah).
 * 🤖 **[builderguild](https://github.com/Nuzuli/builderguild)** — Autonomous software engineering legion (AI Commander + Worker Swarm).
 * 🔍 **[Sosmed-Scanner](https://github.com/Nuzuli/-Sosmed-Scanner-)** — Python CLI untuk cek keberadaan username di profil publik.
 
